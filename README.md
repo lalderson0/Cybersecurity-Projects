@@ -1,0 +1,59 @@
+# Larry Alderson | Cybersecurity Portfolio
+
+## About Me
+
+Cybersecurity student with a project management background
+and hands-on training in networking, vulnerability management,
+incident response and digital forensics.
+
+Currently pursuing cybersecurity training through NexGenT
+and preparing for CompTIA Security+.
+
+My professional interests include defensive cybersecurity,
+security operations, threat detection and incident response.
+
+## Technical Skills
+
+| Category | Tools and Technologies |
+|----------|------------------------|
+| Operating Systems | Windows, Linux, Kali Linux |
+| Networking | TCP/IP, DNS, DHCP, VLANs, Subnetting |
+| Vulnerability Management | OpenVAS, Greenbone |
+| Network Analysis | Wireshark |
+| Digital Forensics | Volatility 3, Scalpel, HxD |
+| Virtualization | Oracle VirtualBox |
+| Network Configuration | Cisco Packet Tracer |
+| Documentation | Obsidian, Markdown |
+
+## Cybersecurity Projects
+
+| Project | Status |
+|---------|--------|
+| Virtual Cybersecurity Home Lab | Documentation pending |
+| OpenVAS Vulnerability Assessment | Documentation in progress |
+| Wireshark Network Traffic Analysis | Documentation pending |
+| Volatility Memory Forensics | Documentation pending |
+| Digital File Recovery with Scalpel | Documentation pending |
+| Network Segmentation and VLANs | Documentation pending |
+
+## Education and Certifications
+
+- Project Management Certificate — Completed
+- NexGenT Cybersecurity Training — In Progress
+- CompTIA Security+ — Preparing
+
+## Career Interests
+
+- Security Operations Center (SOC)
+- Vulnerability Management
+- Incident Response
+- Digital Forensics
+- Threat Detection and Analysis
+
+## Disclaimer
+
+All technical projects are conducted in authorized
+educational or controlled virtual lab environments.
+
+Sensitive information, credentials and proprietary
+course materials are excluded from this portfolio.
