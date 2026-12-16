@@ -33,7 +33,7 @@ security operations, threat detection and incident response.
 | [OpenVAS Vulnerability Assessment](./01-Vulnerability-Management/) | Completed |
 | [Wireshark Network Traffic Analysis](./02-Network-Traffic-Analysis/) | Completed |
 | [Volatility Memory Forensics](./03-Memory-Forensics/) | Completed |
-| Digital File Recovery with Scalpel | Documentation pending |
+| [Digital File Recovery with Scalpel](./05-Digital-File-Recovery/) | Completed |
 | Network Segmentation and VLANs | Documentation pending |
 
 ## Education and Certifications
