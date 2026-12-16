@@ -29,7 +29,7 @@ security operations, threat detection and incident response.
 
 | Project | Status |
 |---------|--------|
-| Virtual Cybersecurity Home Lab | Documentation pending |
+| [Virtual Cybersecurity Home Lab](./04-Virtual-Home-Lab/) | Completed |
 | [OpenVAS Vulnerability Assessment](./01-Vulnerability-Management/) | Completed |
 | [Wireshark Network Traffic Analysis](./02-Network-Traffic-Analysis/) | Completed |
 | [Volatility Memory Forensics](./03-Memory-Forensics/) | Completed |
