@@ -34,7 +34,7 @@ security operations, threat detection and incident response.
 | [Wireshark Network Traffic Analysis](./02-Network-Traffic-Analysis/) | Completed |
 | [Volatility Memory Forensics](./03-Memory-Forensics/) | Completed |
 | [Digital File Recovery with Scalpel](./05-Digital-File-Recovery/) | Completed |
-| Network Segmentation and VLANs | Documentation pending |
+| [Network Segmentation and VLANs](./06-Network-Segmentation/) | Completed |
 
 ## Education and Certifications
 
