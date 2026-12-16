@@ -32,7 +32,7 @@ security operations, threat detection and incident response.
 | Virtual Cybersecurity Home Lab | Documentation pending |
 | [OpenVAS Vulnerability Assessment](./01-Vulnerability-Management/) | Completed |
 | [Wireshark Network Traffic Analysis](./02-Network-Traffic-Analysis/) | Completed |
-| Volatility Memory Forensics | Documentation pending |
+| [Volatility Memory Forensics](./03-Memory-Forensics/) | Completed |
 | Digital File Recovery with Scalpel | Documentation pending |
 | Network Segmentation and VLANs | Documentation pending |
 
