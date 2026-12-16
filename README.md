@@ -1,59 +1,29 @@
 # Larry Alderson | Cybersecurity Portfolio
 
-## About Me
+I'm a NexGenT cybersecurity student preparing for CompTIA Security+ and pursuing entry-level security operations roles. I use packet captures, memory records and network configurations to investigate what happened, explain the risk and identify what to check next.
 
-Cybersecurity student with a project management background
-and hands-on training in networking, vulnerability management,
-incident response and digital forensics.
+## Lab investigations
 
-Currently pursuing cybersecurity training through NexGenT
-and preparing for CompTIA Security+.
+| Project | What I found |
+| --- | --- |
+| [Wireshark · Network traffic analysis](./02-Network-Traffic-Analysis/) | I matched an FTP download to 1,000 plaintext records. The capture showed a transfer, but authorization remained unresolved. |
+| [Volatility 3 · Windows memory forensics](./03-Memory-Forensics/) | I matched an SSH listener to its process. Missing process IDs prevented me from attributing seven connections on port 443 to Chrome. |
+| [OpenVAS · Vulnerability assessment](./01-Vulnerability-Management/) | I reviewed 68 reported findings, including 22 rated high. The export excluded critical findings, so I could not report a critical count. |
+| [Cisco Packet Tracer · VLANs and access controls](./06-Network-Segmentation/) | I traced a blocked trunk to Spanning Tree Protocol and showed why the uplink access list would not filter traffic between data and management VLANs. |
+| [Scalpel · Digital file recovery](./05-Digital-File-Recovery/) | I counted 2,068 distinct spreadsheet paths and traced a PDF keyword match to a citation. Workbook integrity remained unverified. |
+| [VirtualBox · Cybersecurity home lab](./04-Virtual-Home-Lab/) | I mapped five virtual machines and identified where to check network forwarding and shared folders before claiming isolation. |
 
-My professional interests include defensive cybersecurity,
-security operations, threat detection and incident response.
+## Technical skills
 
-## Technical Skills
+- **Security operations** — Packet analysis, vulnerability prioritization and incident documentation with Wireshark and Greenbone OpenVAS.
+- **Digital forensics** — Windows process and socket analysis, browser history queries and file carving with Volatility 3, SQLite and Scalpel.
+- **Networking** — TCP/IP, subnetting, VLANs, 802.1Q trunks, spanning tree, routing and access control lists.
+- **Systems** — Windows, Kali Linux and Oracle VirtualBox.
 
-| Category | Tools and Technologies |
-|----------|------------------------|
-| Operating Systems | Windows, Linux, Kali Linux |
-| Networking | TCP/IP, DNS, DHCP, VLANs, Subnetting |
-| Vulnerability Management | OpenVAS, Greenbone |
-| Network Analysis | Wireshark |
-| Digital Forensics | Volatility 3, Scalpel, HxD |
-| Virtualization | Oracle VirtualBox |
-| Network Configuration | Cisco Packet Tracer |
-| Documentation | Obsidian, Markdown |
+## Education and credentials
 
-## Cybersecurity Projects
-
-| Project | Status |
-|---------|--------|
-| [Virtual Cybersecurity Home Lab](./04-Virtual-Home-Lab/) | Completed |
-| [OpenVAS Vulnerability Assessment](./01-Vulnerability-Management/) | Completed |
-| [Wireshark Network Traffic Analysis](./02-Network-Traffic-Analysis/) | Completed |
-| [Volatility Memory Forensics](./03-Memory-Forensics/) | Completed |
-| [Digital File Recovery with Scalpel](./05-Digital-File-Recovery/) | Completed |
-| [Network Segmentation and VLANs](./06-Network-Segmentation/) | Completed |
-
-## Education and Certifications
-
+- NexGenT cybersecurity training — In progress
+- CompTIA Security+ — Exam preparation in progress
 - Project Management Certificate — Completed
-- NexGenT Cybersecurity Training — In Progress
-- CompTIA Security+ — Preparing
 
-## Career Interests
-
-- Security Operations Center (SOC)
-- Vulnerability Management
-- Incident Response
-- Digital Forensics
-- Threat Detection and Analysis
-
-## Disclaimer
-
-All technical projects are conducted in authorized
-educational or controlled virtual lab environments.
-
-Sensitive information, credentials and proprietary
-course materials are excluded from this portfolio.
+These projects document training labs. I summarize the evidence and keep raw captures, memory images, credentials and course materials private.
